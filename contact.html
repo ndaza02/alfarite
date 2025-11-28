@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-[#0f172a]">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Alfarite</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config -->
+    <script src="js/tailwind.config.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="antialiased font-sans selection:bg-brand-accent selection:text-white">
+
+    <!-- Noise Texture -->
+    <div class="noise-overlay"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-40 px-6 py-8 flex justify-between items-center mix-blend-difference text-white">
+        <a href="index.html" class="text-2xl font-serif font-bold tracking-[0.2em] hover-trigger">
+            <img src="images/logo.png" alt="Alfarite" class="h-16 md:h-20 w-auto">
+        </a>
+
+        <div class="hidden md:flex items-center gap-12">
+            <a href="about.html"
+                class="text-xs font-medium tracking-[0.2em] uppercase hover:text-brand-accent transition-colors hover-trigger relative group">
+                Philosophy
+                <span
+                    class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="projects.html"
+                class="text-xs font-medium tracking-[0.2em] uppercase hover:text-brand-accent transition-colors hover-trigger relative group">
+                Projects
+                <span
+                    class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="services.html"
+                class="text-xs font-medium tracking-[0.2em] uppercase hover:text-brand-accent transition-colors hover-trigger relative group">
+                Services
+                <span
+                    class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+            </a>
+        </div>
+
+        <a href="contact.html" class="flex items-center gap-2 hover-trigger group">
+            <span
+                class="hidden md:block text-xs font-medium tracking-[0.2em] uppercase text-brand-accent transition-colors">Contact</span>
+            <div
+                class="w-10 h-10 border border-brand-accent rounded-full flex items-center justify-center bg-brand-accent/10 transition-all">
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-brand-accent"></i>
+            </div>
+        </a>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-40 pb-20 px-6 md:px-20">
+        <h1 class="text-6xl md:text-8xl font-serif font-bold text-white mb-8 scroll-reveal">
+            Get in <span class="text-brand-accent italic">Touch</span>
+        </h1>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="pb-32 px-6 md:px-20 relative z-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <!-- Contact Info -->
+            <div class="flex flex-col gap-12">
+                <div>
+                    <h3 class="text-xs text-brand-concrete tracking-[0.2em] uppercase mb-4">Visit Us</h3>
+                    <p class="text-2xl font-serif text-white">
+                        124 Concrete Ave, Industrial District<br>
+                        New York, NY 10012
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-xs text-brand-concrete tracking-[0.2em] uppercase mb-4">Email Us</h3>
+                    <a href="mailto:info@alfarite.co.zw"
+                        class="text-2xl font-serif text-white hover:text-brand-accent transition-colors hover-trigger">
+                        info@alfarite.co.zw
+                    </a>
+                </div>
+                <div>
+                    <h3 class="text-xs text-brand-concrete tracking-[0.2em] uppercase mb-4">Call Us</h3>
+                    <a href="tel:+15550123456"
+                        class="text-2xl font-serif text-white hover:text-brand-accent transition-colors hover-trigger">
+                        +1 (555) 012-3456
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="flex flex-col gap-8">
+                <div class="flex flex-col gap-2">
+                    <label for="name" class="text-xs text-brand-concrete tracking-[0.2em] uppercase">Name</label>
+                    <input type="text" id="name"
+                        class="bg-transparent border-b border-white/20 py-4 text-white focus:border-brand-accent focus:outline-none transition-colors hover-trigger"
+                        placeholder="John Doe">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label for="email" class="text-xs text-brand-concrete tracking-[0.2em] uppercase">Email</label>
+                    <input type="email" id="email"
+                        class="bg-transparent border-b border-white/20 py-4 text-white focus:border-brand-accent focus:outline-none transition-colors hover-trigger"
+                        placeholder="john@example.com">
+                </div>
+                <div class="flex flex-col gap-2">
+                    <label for="message" class="text-xs text-brand-concrete tracking-[0.2em] uppercase">Message</label>
+                    <textarea id="message" rows="4"
+                        class="bg-transparent border-b border-white/20 py-4 text-white focus:border-brand-accent focus:outline-none transition-colors hover-trigger resize-none"
+                        placeholder="Tell us about your project..."></textarea>
+                </div>
+                <button type="submit"
+                    class="mt-8 px-8 py-4 border border-white/20 text-white text-xs tracking-[0.2em] uppercase hover:bg-brand-accent hover:border-brand-accent transition-all hover-trigger w-max">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#020617] text-white pt-32 pb-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-12 text-xs text-brand-concrete tracking-widest uppercase">
+                <span>&copy; 2024 Alfarite</span>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

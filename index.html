@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-[#0f172a]">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfarite | Building Legacy</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config -->
+    <script src="js/tailwind.config.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="antialiased font-sans selection:bg-brand-accent selection:text-white">
+
+    <!-- Noise Texture -->
+    <div class="noise-overlay"></div>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="text-4xl md:text-6xl font-serif text-white tracking-widest overflow-hidden">
+            <span class="loader-text block translate-y-full">ALFARITE</span>
+        </div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 w-full z-40 px-6 py-8 flex justify-between items-center mix-blend-difference text-white opacity-0 nav-anim">
+        <a href="#" class="text-2xl font-serif font-bold tracking-[0.2em] hover-trigger">
+            <img src="images/logo.png" alt="Alfarite" class="h-16 md:h-20 w-auto">
+        </a>
+
+        <div class="hidden md:flex items-center gap-12">
+            <a href="#about"
+                class="text-xs font-medium tracking-[0.2em] uppercase hover:text-brand-accent transition-colors hover-trigger relative group">
+                Philosophy
+                <span
+                    class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#projects"
+                class="text-xs font-medium tracking-[0.2em] uppercase hover:text-brand-accent transition-colors hover-trigger relative group">
+                Projects
+                <span
+                    class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+            </a>
+            <a href="#services"
+                class="text-xs font-medium tracking-[0.2em] uppercase hover:text-brand-accent transition-colors hover-trigger relative group">
+                Services
+                <span
+                    class="absolute -bottom-2 left-0 w-0 h-[1px] bg-brand-accent transition-all duration-300 group-hover:w-full"></span>
+            </a>
+        </div>
+
+        <button class="flex items-center gap-2 hover-trigger group">
+            <span
+                class="hidden md:block text-xs font-medium tracking-[0.2em] uppercase group-hover:text-brand-accent transition-colors">Contact</span>
+            <div
+                class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center group-hover:border-brand-accent group-hover:bg-brand-accent/10 transition-all">
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-white group-hover:text-brand-accent"></i>
+            </div>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full h-screen overflow-hidden flex items-center justify-center">
+        <!-- Background Parallax -->
+        <div class="absolute inset-0 z-0 hero-bg-wrapper scale-110">
+            <div class="absolute inset-0 bg-gradient-to-b from-brand-dark/30 via-transparent to-brand-dark z-10"></div>
+            <div class="absolute inset-0 bg-black/40 z-10"></div> <!-- Dimmer -->
+            <video src="videos/hero-cranes.webm" autoplay muted playsinline
+                   class="w-full h-full object-cover object-center hero-bg-video">
+                Sorry, your browser doesn't support embedded videos.
+            </video>
+        </div>
+
+        <div class="relative z-20 text-center px-4 flex flex-col items-center">
+            <span
+                class="text-brand-accent text-xs md:text-sm tracking-[0.4em] uppercase mb-6 hero-text-reveal block opacity-0 translate-y-8">Est.
+                1982</span>
+
+            <h1
+                class="text-6xl md:text-8xl lg:text-9xl font-serif font-bold text-white leading-[0.9] tracking-tighter mb-8 mix-blend-overlay">
+                <div class="overflow-hidden"><span class="block hero-title-line translate-y-full">BUILDING</span></div>
+                <div class="overflow-hidden"><span
+                        class="block hero-title-line translate-y-full italic text-brand-concrete/80 font-light">LEGACY</span>
+                </div>
+            </h1>
+
+            <p
+                class="max-w-md text-brand-concrete font-light leading-relaxed text-sm md:text-base hero-text-reveal opacity-0 translate-y-8">
+                We craft monolithic structures that stand as testaments to time, blending raw materials with refined
+                engineering.
+            </p>
+
+            <div class="mt-16 hero-text-reveal opacity-0 translate-y-8">
+                <div class="w-[1px] h-24 bg-gradient-to-b from-brand-accent to-transparent mx-auto"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 px-6 md:px-20 relative z-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <!-- Left: Title -->
+            <div class="lg:col-span-4">
+                <h2 class="text-xs text-brand-accent tracking-[0.3em] uppercase mb-4 scroll-reveal">The Philosophy</h2>
+                <div class="h-[1px] w-12 bg-white/20 mb-8 scroll-reveal"></div>
+                <p class="text-2xl md:text-3xl font-serif text-white leading-tight scroll-reveal">
+                    "Concrete is not just material. It is liquid stone, waiting for a purpose."
+                </p>
+            </div>
+
+            <!-- Right: Content -->
+            <div class="lg:col-span-8 flex flex-col gap-12">
+                <p class="text-lg md:text-xl text-brand-concrete font-light leading-relaxed split-text-reveal">
+                    At Alfarite, we believe in the honesty of materials. We strip away the unnecessary to reveal
+                    the essential structure. Our approach is rooted in brutalism but refined for modern luxury. Every
+                    line is intentional, every surface is considered, and every space is designed to evoke a profound
+                    sense of permanence.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8 border-t border-white/5">
+                    <div class="scroll-reveal">
+                        <span class="text-5xl font-serif text-white block mb-2">150+</span>
+                        <span class="text-xs text-brand-concrete tracking-[0.2em] uppercase">Projects Delivered</span>
+                    </div>
+                    <div class="scroll-reveal">
+                        <span class="text-5xl font-serif text-white block mb-2">40</span>
+                        <span class="text-xs text-brand-concrete tracking-[0.2em] uppercase">International Awards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horizontal Scroll Projects Section -->
+    <section id="projects" class="relative z-20 bg-brand-light text-brand-dark overflow-hidden">
+        <div class="projects-wrapper h-screen flex items-center overflow-hidden sticky top-0">
+            <div class="projects-container flex items-center pl-6 md:pl-20 gap-12 md:gap-24 w-max">
+
+                <!-- Intro Card -->
+                <div class="w-[80vw] md:w-[30vw] shrink-0">
+                    <h2
+                        class="text-7xl md:text-9xl font-serif font-bold text-brand-dark opacity-10 absolute -left-10 -top-20 pointer-events-none">
+                        WORK</h2>
+                    <h3 class="text-4xl md:text-6xl font-serif mb-6 relative">Selected <br><span
+                            class="italic text-brand-accent">Works</span></h3>
+                    <p class="text-gray-600 max-w-sm mb-8 leading-relaxed">
+                        A curation of our most defining architectural achievements. Swipe to explore.
+                    </p>
+                    <div class="flex items-center gap-4 text-brand-accent animate-pulse">
+                        <span class="text-xs tracking-widest uppercase">Scroll</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Project 1 -->
+                <div
+                    class="project-card group relative w-[80vw] md:w-[50vw] h-[60vh] shrink-0 cursor-none hover-trigger overflow-hidden bg-black">
+                    <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2700&auto=format&fit=crop"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 ease-out"
+                        alt="The Onyx Villa">
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-8 md:p-12 bg-gradient-to-t from-black/90 to-transparent translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <span class="text-brand-accent text-xs tracking-[0.2em] uppercase mb-2 block">Residential</span>
+                        <h4 class="text-3xl md:text-4xl font-serif text-white">The Onyx Villa</h4>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div
+                    class="project-card group relative w-[80vw] md:w-[50vw] h-[60vh] shrink-0 cursor-none hover-trigger overflow-hidden bg-black">
+                    <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=2070&auto=format&fit=crop"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 ease-out"
+                        alt="Vertex Corporate">
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-8 md:p-12 bg-gradient-to-t from-black/90 to-transparent translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <span class="text-brand-accent text-xs tracking-[0.2em] uppercase mb-2 block">Commercial</span>
+                        <h4 class="text-3xl md:text-4xl font-serif text-white">Vertex Tower</h4>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div
+                    class="project-card group relative w-[80vw] md:w-[50vw] h-[60vh] shrink-0 cursor-none hover-trigger overflow-hidden bg-black">
+                    <img src="https://images.unsplash.com/photo-1518005052357-e98715009e66?q=80&w=2065&auto=format&fit=crop"
+                        class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 ease-out"
+                        alt="Brutalist Museum">
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-8 md:p-12 bg-gradient-to-t from-black/90 to-transparent translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <span class="text-brand-accent text-xs tracking-[0.2em] uppercase mb-2 block">Cultural</span>
+                        <h4 class="text-3xl md:text-4xl font-serif text-white">Mono Museum</h4>
+                    </div>
+                </div>
+
+                <!-- Spacer -->
+                <div class="w-[10vw] shrink-0"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 px-6 md:px-20 bg-brand-dark relative z-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-24 border-b border-white/10 pb-10">
+                <h2 class="text-4xl md:text-6xl font-serif text-white">Our Expertise</h2>
+                <a href="#"
+                    class="text-brand-concrete text-sm tracking-[0.2em] uppercase hover:text-white transition-colors mt-6 md:mt-0 group flex items-center gap-2 hover-trigger">
+                    View All Services <i data-lucide="arrow-right"
+                        class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="service-item p-10 border border-white/5 bg-white/[0.02] hover:bg-brand-accent/5 transition-all duration-500 hover-trigger group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-0 bg-brand-accent transition-all duration-500 group-hover:h-full">
+                    </div>
+                    <i data-lucide="layers" class="w-10 h-10 text-brand-accent mb-8"></i>
+                    <h3 class="text-2xl font-serif text-white mb-4">Architectural Design</h3>
+                    <p class="text-brand-concrete text-sm leading-relaxed font-light">
+                        Conceptualizing spaces that defy convention. We move from sketch to BIM with precision.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="service-item p-10 border border-white/5 bg-white/[0.02] hover:bg-brand-accent/5 transition-all duration-500 hover-trigger group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-0 bg-brand-accent transition-all duration-500 group-hover:h-full">
+                    </div>
+                    <i data-lucide="hard-hat" class="w-10 h-10 text-brand-accent mb-8"></i>
+                    <h3 class="text-2xl font-serif text-white mb-4">Construction Management</h3>
+                    <p class="text-brand-concrete text-sm leading-relaxed font-light">
+                        End-to-end oversight ensuring safety, structural integrity, and timeline adherence.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="service-item p-10 border border-white/5 bg-white/[0.02] hover:bg-brand-accent/5 transition-all duration-500 hover-trigger group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-0 bg-brand-accent transition-all duration-500 group-hover:h-full">
+                    </div>
+                    <i data-lucide="ruler" class="w-10 h-10 text-brand-accent mb-8"></i>
+                    <h3 class="text-2xl font-serif text-white mb-4">Urban Planning</h3>
+                    <p class="text-brand-concrete text-sm leading-relaxed font-light">
+                        Integrating large-scale structures into existing urban fabrics seamlessly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#020617] text-white pt-32 pb-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-20 mb-32">
+                <div>
+                    <h2
+                        class="text-6xl md:text-8xl font-serif font-bold leading-none mb-10 hover:text-transparent hover:bg-clip-text hover:bg-gradient-to-r hover:from-white hover:to-brand-concrete transition-all cursor-default">
+                        Let's Build <br> <span class="text-brand-accent italic">Tomorrow.</span>
+                    </h2>
+                    <a href="mailto:info@alfarite.co.zw"
+                        class="inline-flex items-center gap-4 text-xl md:text-2xl font-light hover:text-brand-accent transition-colors hover-trigger">
+                        info@alfarite.co.zw <i data-lucide="arrow-up-right" class="w-6 h-6"></i>
+                    </a>
+                </div>
+
+                <div class="flex flex-col justify-end items-start md:items-end">
+                    <div class="flex gap-8 mb-8">
+                        <a href="#"
+                            class="text-sm tracking-[0.2em] uppercase text-brand-concrete hover:text-white transition-colors hover-trigger">Instagram</a>
+                        <a href="#"
+                            class="text-sm tracking-[0.2em] uppercase text-brand-concrete hover:text-white transition-colors hover-trigger">LinkedIn</a>
+                        <a href="#"
+                            class="text-sm tracking-[0.2em] uppercase text-brand-concrete hover:text-white transition-colors hover-trigger">Twitter</a>
+                    </div>
+                    <p class="text-brand-concrete font-light max-w-xs text-left md:text-right">
+                        124 Concrete Ave, Industrial District<br>
+                        New York, NY 10012
+                    </p>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-white/5 text-xs text-brand-concrete tracking-widest uppercase">
+                <span>&copy; 2024 Alfarite</span>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
